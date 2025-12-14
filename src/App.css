@@ -1,0 +1,15 @@
+*{
+  background-color: rgb(200, 200, 213);
+ 
+}
+.a{
+  font-family: sans-serif;
+  text-align: center;
+  margin-top: 50px;
+}
+.b{
+  background-color: wheat;
+  font-family: sans-serif;
+  text-align: center;
+  margin-top: 20px;
+}
